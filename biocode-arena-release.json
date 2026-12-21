@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "45a6e50d1b432d5739fcb1bab6f3dd830be3b0a1d41163cde55fc8c03ee8a965",
+  "bench": "msa",
+  "provenance": {
+    "backend": "claude",
+    "cli_version": "2.1.354 (Claude Code)",
+    "context": "none",
+    "development_id": "20261221T122155757050_msa_claude_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "9c9fa38b5f83cb13f34c0b4d76f4d3206a40f88939b1c682d704d51a0e15c723",
+    "mode": "agent",
+    "model": "claude-opus-5-6",
+    "prompt_sha256": "a81b6368b325e2746a33af1834d06d2cda67da310b7b09f031df6c0a36cbc93b",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "Tidemark"
+}
